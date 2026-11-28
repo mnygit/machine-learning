@@ -1,0 +1,15 @@
+# Anaconda
+anaconda_projects/
+
+# Python environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset files
+data/
+data.zip
+
+# macOS
+.DS_Store
